@@ -145,6 +145,11 @@
 
 ![Simon Collins](my-children/all-wondering-if-the-father-is-simon-collins.png)
 
+## Pixie Wagstaff
+
+- I had a picture of her but it's gone now.
+- She looks exactly like me as a 6 year old, and she even has my pixie ear.
+
 ## Pixie's brother
 
 ![Pixie's brother](my-children/pixies-brother.png)
