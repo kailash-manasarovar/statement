@@ -113,12 +113,14 @@
 ![A live birth on 15th June 2023](my-children/new-born-baby-15-june-2023.png)
 
 - This was the day Steve started the first course he'd done in Ireland since February 2020, and the first time I had seen him since then.
+- Could they have induced on purpose? Is there any end to their monstrousness?
 - The 12th June was my switcheroo "funeral" at the conservatory and later back at mine live-streamed to millions.
 - I was reeling inside; I could hardly string thoughts together I was so traumatized.
 - I thought it was because of the bullying at the conservatory but it was much, much more on top of constant drugging.
 - AND I think I had started feeling my children by then too.
 - I remember sitting listening to everyone, never speaking, thinking constantly about being pregnant and having children at the sessions throughout 2023-2026. It was always right there, front of mind.
 - Triplets was a strong theme from 2023 too.
+- I sat there, in class, and knew I was going to have children. It was just going around and around in my head constantly. I was so high. Idiot monsters.
 
 ## The beautiful boy in Tiferet Square
 
