@@ -161,6 +161,15 @@
 - Horrifying.
 - Please help them get safe.
 
+## Crystal Ann's child
+
+- I'm not sure if it's a boy or a girl.
+- Crystal Ann knows the Lopez Cano's extremely well and was likely invited to participate in some murder porn, or leg removal porn - I guess they get a rush when the poor soul wakes up to find they've no legs.
+
+![Crystal Ann's child](my-children/crystal-anns-child.jpg)
+
+- You can imagine how unsafe this child is right now.
+
 ## Richard Freed
 
 ![Richard Freed](my-children/stolen-children-2-richard-freed.png)
