@@ -80,6 +80,13 @@
 - It's unconscionable.
 - I'm just wondering how Anita tells her son she deliberately led his true mother to what she very much knew would be her death by porn.
 
+### Anita and Felix (the cat) in Cuba
+
+- Then there was the three weeks where Anita had lost her passport and had to stay in Cuba with the boy while Matthew went home.
+- I think they must have been experimenting on him cos they knew about the poisoning from Hazel in 2007.
+- I suppose he was initially made for porn, then when it got around I was even more "special" than just the most famous rape-victim in the world... God knows. God help him.
+- I pray he's safe now.
+
 ## Ruth
 
 - A tiny baby, conceived in or around May 2024, in Bali.
