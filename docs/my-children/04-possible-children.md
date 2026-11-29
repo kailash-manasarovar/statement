@@ -42,6 +42,7 @@
 
 - She has a brother, they're identical.
 - I can't find his pic just at the moment, but I believe he went to Jonathan's family from Transforming Touch who I met in Israel in June and September 2025, which means all those hints and whispers from him and Mrs Wasserman (Jonathan is Mrs Wasserman's nephew) were actually because he ALREADY had a child of mine! It's incredible! No wonder she wept.
+- This girl looks exactly like the girl the Lourdes sanctuary Big-Brother porn team sent to the grotto just a month or so back when it was all kicking off. Are they the same child?
 
 ## A lot of them look very similar
 
