@@ -34,8 +34,14 @@
 ![Another one of mine](my-children/possible-children-2.png)
 
 - Here she is again.
+- I think she was stolen from me at the Marriott in Belfast in 2019 after having been "driven" there by criminal gangs, on request by the Americans obviously.
+- I became very depressed and God said something to me about it.
+- Her father is Antonio.
 
 ![First day of school](my-children/first-day-of-school.png)
+
+- She has a brother, they're identical.
+- I can't find his pic just at the moment, but I believe he went to Jonathan's family from Transforming Touch who I met in Israel in June and September 2025, which means all those hints and whispers from him and Mrs Wasserman (Jonathan is Mrs Wasserman's nephew) were actually because he ALREADY had a child of mine! It's incredible! No wonder she wept.
 
 ## A lot of them look very similar
 
