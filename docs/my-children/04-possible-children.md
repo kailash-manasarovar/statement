@@ -130,3 +130,24 @@
 ![Boy in the square](my-children/boy-in-the-square.png)
 
 - It was an unusual moment though.
+
+## Cork boys
+
+![Cork boys](my-children/cork-boys.png)
+
+## Brian Spector lookalike
+
+![Brian Spector](my-children/he-looks-nice-again.png)
+
+## Simon Collins
+
+![Simon Collins](my-children/all-wondering-if-the-father-is-simon-collins.png)
+
+## Pixie's brother
+
+![Pixie's brother](my-children/pixies-brother.png)
+
+## Richard Freed
+
+![Richard Freed](my-children/stolen-children-2-richard-freed.png)
+
