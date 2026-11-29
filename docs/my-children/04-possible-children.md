@@ -157,3 +157,14 @@
 
 ![The two with spy fathers](my-children/the-two-with-spy-fathers.jpg)
 
+## She looks so like me, just like Pixie
+
+![So like me](my-children/looks-so-like-me.jpg)
+
+## Another two
+
+![Another](my-children/another.jpg)
+
+![Another again](my-children/another-again.jpg)
+
+
