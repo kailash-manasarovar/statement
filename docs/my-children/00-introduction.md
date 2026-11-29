@@ -1,6 +1,7 @@
 # Introduction
 
-- This small pamphlet follows on from Fear & Loathing in Las Marinas, my attempts at uncovering the truth about what was happening to me and save my life at the same time.
+- This section was going to be a new website about my stolen children but I decided to add it all in here instead.
+- It's a bit of a mess. I'll get around to tidying it up soon.
 
 ## Lockerbie
 
