@@ -154,6 +154,13 @@
 
 ![Pixie's brother](my-children/pixies-brother.png)
 
+## 5 siblings with the same proud father
+
+- I saw this pic of them, there's five of them, all look like me, seems like all girls but maybe one of them went trans (they abort the boys you see).
+- One of them is clearly doing porn already.
+- Horrifying.
+- Please help them.
+
 ## Richard Freed
 
 ![Richard Freed](my-children/stolen-children-2-richard-freed.png)
