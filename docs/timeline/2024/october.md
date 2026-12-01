@@ -663,7 +663,7 @@ function googleTranslateElementInit() {
 - I used to think it was because of my anti-woke, women's rights activities and the extraordinary manner in which an industrial spy (Nadim) was free to cause enormous trouble with the backend tech systems, and find out about my private political activities and stick the boot in for me, just weeks after I started.
 - I was wrong about Nadim.
 - [He was an actor](../2023/november.md#nadim-kobesi), hired to abuse me for a criminal porn-addict community.
-- The [porn fatwa](../2000-to-2010/2003.md#porn-fatwa) had made me part of a very lucrative porn genre; the *female-tech-colleague-you-despise* genre.
+- The [porn fatwa](../2000-to-2010/2003.md#porn-fatwa-after-receiving-lockerbie-compensation) had made me part of a very lucrative porn genre; the *female-tech-colleague-you-despise* genre.
 - Everything I did in my life was monitored and manipulated by hackers for the paying porn addicts, and these were often men working alongside me in tech companies.
 - Furthermore, anyone at Polygon who knew what had happened to me at [the Bali offsite](may.md#bali), and what was happening to me at the hands of criminal gangs in Denia, will have probably known I was going to murdered soon; it's what they do.
 - Did they get a tip off via Paloma or the criminals, advising them to fire me before I was murdered?

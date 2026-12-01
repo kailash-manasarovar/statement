@@ -238,7 +238,7 @@ function googleTranslateElementInit() {
 ## zkSync
 
 - I start my new role at zkSync.
-- Looking back, I'm certain some of the men at zkSync were subscribing to the spy-cam porn and were aware of [my sedated rape-porn history](../2000-to-2010/2003.md#porn-fatwa).
+- Looking back, I'm certain some of the men at zkSync were subscribing to the spy-cam porn and were aware of [my sedated rape-porn history](../2000-to-2010/2003.md#porn-fatwa-after-receiving-lockerbie-compensation).
 - My role at zkSync was another fabulous job which turns sour the minute you walk through the door, really sour.
 - The men at zkSync build up the stress and tension, in-step with teachers and staff at the porn-school conservatory of Dénia, to extraordinary levels on the run up to [12th June 2023](../2023/june.md#monday-12th-june-2023), my "funeral", after which I resign.
 - I believe my resignation was a requirement from the gangs, and expected, especially by [Bruno who was ready to make his move](june.md#sunday-18th-june-alicante-airport).
