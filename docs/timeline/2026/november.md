@@ -33,3 +33,16 @@ function googleTranslateElementInit() {
 
 - My N26 account has only had **31** cents in it since March.
 - I always found that interesting.
+
+## Two full cleanses of the air system at the hotel
+
+- I'm staying at the Thalazur Saint Jean de Luz.
+- I thought it'd be nice and quiet.
+- A few days in and the spies get there.
+- During my stay I believe they sedated-and-pierced me twice.
+- In the second week, the air vent system on the whole floor section was filtered and cleaned, a huge job.
+- They did exactly the same the following week.
+- The painters are working in the room opposite, except they're not painters. They show me the room - the spies like me a little you see - and it's all set up like an operating room.
+- I notice some pierce wounds on my belly and in my groins which are a mess from piercings over these years.
+- I have no human rights anywhere in the world.
+- Who has my children?
