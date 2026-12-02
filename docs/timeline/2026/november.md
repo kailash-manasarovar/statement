@@ -42,7 +42,7 @@ function googleTranslateElementInit() {
 - During my stay I believe they sedated-and-pierced me twice.
 - In the second week, the air vent system on the whole floor section was filtered and cleaned, a huge job.
 - They did exactly the same the following week.
-- The painters are working in the room opposite, except they're not painters. They show me the room - the spies like me a little you see - and it's all set up like an operating room.
+- The painters are working in the room opposite, except they're not painters. They show me the room - the spies like me a little you see, a lot more than their bosses know - and it's all set up like an operating room.
 - I notice some pierce wounds on my belly and in my groins which are a mess from piercings over these years.
 - I have no human rights anywhere in the world.
 - Who has my children apart from perverts and porn-addicts and pornographers?
