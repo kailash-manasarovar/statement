@@ -673,7 +673,7 @@ function googleTranslateElementInit() {
 ![Wounded angel](../../content/images/wounded-angel.jpeg)
 
 - But, the *very intentional* memory trigger didn't hit consciousness until after I had chatted with Brian on Facebook.
-- I think the day after we chatted, the memory flew in and I remembered the unusual incident in Amsterdam in 2001 where [I had seen the very ugly man in the back of the car](../2000-to-2010/2001.md#amsterdam) as we were driving out of the hotel for the ferry back to the UK.
+- I think the day after we chatted, the memory flew in and I remembered the unusual incident in Amsterdam in 2001 where [I had seen the very ugly man in the back of the car](../2000-to-2010/2001.md#leaving-amsterdam) as we were driving out of the hotel for the ferry back to the UK.
 - Of course, I contact Brian immediately again to ask him if he remembers the events.
 - He writes something like, *we were very high in those days", and blocks me.
 - I think nothing of it, or I'm unable to think more on it, because I continue to be drugged clandestinely throughout 2024 and 2025, until October 2025 when I figure out [the switcheroo porn scam](../2025/october.md#thunderbolt-clarity).

@@ -192,7 +192,7 @@ However, I am aware of growing international support for my endeavors; and a sol
 - It turns out, they had been sedating and raping me for years already, long before the "switcheroo" events and my sex-slave porn-stardom at the Vilamar apartments of Carrer Furs, Dénia, between 2022 and 2024.
 - I was repeatedly sedated, raped, and filmed in my homes in Joan Fuster between 2014-2016, Passeig Periodista Ramon Ortega between 2012-2014, and even in Cami Llavador between 2006-2009.
 - My father brought my mother to Dénia for the same reason in 2016.
-- I was sedated and raped in [Amsterdam in 2001](timeline/2000-to-2010/2001.md#amsterdam) by my boyfriend Brian and his criminal associates from North London and Dénia.
+- I was sedated and raped in [Amsterdam in 2001](timeline/2000-to-2010/2001.md#leaving-amsterdam) by my boyfriend Brian and his criminal associates from North London and Dénia.
 - One of those criminal associates, a man with a severe facial disfigurement who may be related to another ex-boyfriend of mine Matthew Copeland, was set up to [repeat that event](timeline/2024/august.md#ugly) in France in 2024 when the porn-gangs were panicking and needed someone to throw under the bus.
 - I was sedated and raped repeatedly in August-September of 1989 in Tottenham by North London rape-gangs.
 - I was sedated and raped by a multitude while believing I was a member of [the N8 band](timeline/the-90s/1990.md#n8) between 1990-1992, and all the boyfriends I have had since then knew me for this reason and so continued the sedate-and-rape efforts.

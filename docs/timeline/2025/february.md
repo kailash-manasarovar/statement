@@ -82,7 +82,7 @@ function googleTranslateElementInit() {
 - A whole community of porn-addicts knows very well about [*Batman and little girl*](../../evidence/memes-and-triggers.md#batman-and-little-girl), an early meme from the very famous [switcheroo days](../../crimes/protagonists/vidal-sastre.md#seven-devils) where Batman was one of the taller more muscular men pretending to be a school teacher at the conservatory, a genuinely good looking man, but a total twat in his behavior.
 - Was he the dummy good-looking trumpet teacher who was a little bit thick who seemed to have never spoken to a woman in his whole life; someone they always relied on for the film star element of the love affair trick?
 - I have this man down in [second place, one of at least four potentials](../../crimes/protagonists/vidal-sastre.md#seven-devils), next to [the first man](../../crimes/protagonists/vidal-sastre.md#the-older-slimmer-shorter-greyer-man-the-angel) who does seem like he could be some sort of relation.
-- I can state, categorically, that I will remember each and every one of the men that turned up to classes at the conservatory when I see pictures of them again, and certainly even some of the men that turned up in my bedroom too, some of whom I was familiar with from [over twenty-five years ago](../2000-to-2010/2001.md#amsterdam).
+- I can state, categorically, that I will remember each and every one of the men that turned up to classes at the conservatory when I see pictures of them again, and certainly even some of the men that turned up in my bedroom too, some of whom I was familiar with from [over twenty-five years ago](../2000-to-2010/2001.md#leaving-amsterdam).
 - Even Maria Hontanilla would mention *Batman and little girl* at piano classes while the switcheroo porn was being filmed live at the conservatory.
 - I do a double take when I see the Batman mural on the El Pais office wall and I decide to go into the offices the following day to talk to a reporter.
 - I go in and I explain I have a major story and ask to speak to a reporter.
@@ -536,7 +536,7 @@ Anyway. With the best. Tell your team to come into the office pls.
 - He talks about Jerry Brady a lot and how Jerry Brady drives Marky Mark around when he comes to the UK.
 - Is he trying to set up a "date"?
 - Was Jerry involved in the ugly sedating business?
-- Jerry was mates with my boyfriend Brian at the time [Auggie and his pals from Dénia sedated-and-raped me in Amsterdam with Brian's help](../2000-to-2010/2001.md#amsterdam).
+- Jerry was mates with my boyfriend Brian at the time [Auggie and his pals from Dénia sedated-and-raped me in Amsterdam with Brian's help](../2000-to-2010/2001.md#leaving-amsterdam).
 - Did Jerry and his missus know about all that too? 
 - Paul keeps suggesting we go swimming regularly, something we used to do in the 90s.
 - I decline. It's a strange request that takes me a while to figure out.
@@ -589,7 +589,7 @@ Anyway. With the best. Tell your team to come into the office pls.
 - I ask him how.
 - He says he gets the rod, sticks it down into where the fatberg is blocking everything, and just keeps poking.
 - *You just keep poking at it and eventually it gives*, he says.
-- In the Autumn of this year, I will ask [Lea Batton](../the-90s/1991.md#lea-batton), life-long friend and compadre of Paul on Facebook to tell Paul - who has blocked me since I found out about [Ugly and the gang](../2000-to-2010/2001.md#amsterdam) - my story is like a fatberg, *you just keep poking at it for long enough and eventually it gives*.
+- In the Autumn of this year, I will ask [Lea Batton](../the-90s/1991.md#lea-batton), life-long friend and compadre of Paul on Facebook to tell Paul - who has blocked me since I found out about [Ugly and the gang](../2000-to-2010/2001.md#leaving-amsterdam) - my story is like a fatberg, *you just keep poking at it for long enough and eventually it gives*.
 - Paul, Lea, Matthew Copeland, and all their mates, most of North London it transpires, including my boyfriend Brian and his family (probably not his sister, you know the way they are) from 2001, know [Ugly - sedating and rapist ex-friend of the Dénia porn-gangs](../2024/august.md#ugly) - pretty well by all accounts.
 - Let the fatberg release.
 

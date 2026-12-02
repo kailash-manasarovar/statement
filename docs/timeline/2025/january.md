@@ -221,7 +221,7 @@ function googleTranslateElementInit() {
 - Paul never got over it and, to this day, he believes Dennis was a force for good in his life.
 - In fact, I believe this is what drew me and Paul together as friends in the 90s - aside from the pedophile porn I was starring in that everyone knew about except me.
 - Our shared child sexual grooming experiences made escape with drugs and alcohol very appealing.
-- I wasn't to know until late 2025 that Paul knew all about [Ugly and my ex-boyfriend Brian's criminal sex-offending activities in Amsterdam in 2001](../2000-to-2010/2001.md#amsterdam) (Paul and Brian were very close mates at the time), and I suspect there was a potential repeat of the sedating-and-raping in Hastings with the boys not long after.
+- I wasn't to know until late 2025 that Paul knew all about [Ugly and my ex-boyfriend Brian's criminal sex-offending activities in Amsterdam in 2001](../2000-to-2010/2001.md#leaving-amsterdam) (Paul and Brian were very close mates at the time), and I suspect there was a potential repeat of the sedating-and-raping in Hastings with the boys not long after.
 - In fact, the last time I ever saw Paul was that night [he turned up with the boys](../2000-to-2010/2002.md#the-boys-come-round) and Brian became apoplectic with jealousy about something he wouldn't tell me about, and the boys left before anyone else got up and I never saw any of them again.
 - Did they scurry away ashamed; unable to face looking me in the eye the next morning?
 - Seems likely.
@@ -909,7 +909,7 @@ function googleTranslateElementInit() {
 - And that is all he says.
 - At the time I thought a statement like this was not entirely appropriate, but I couldn't really figure out why.
 - I think if I had been in Paul's position, I would have reacted differently; alarmed, shocked, angry, upset, trying to think of ways to help.
-- Paul's quiet statement perhaps reflects a sense of knowing exactly what had been going on, and knowing way more than what I just told him including the severity of the continuous sexual and violent attacks while sedated, and just not caring much at all about it while being careful not to incriminate himself given he was well aware of [the Ugly business from twenty-five years previous](../2000-to-2010/2001.md#amsterdam).
+- Paul's quiet statement perhaps reflects a sense of knowing exactly what had been going on, and knowing way more than what I just told him including the severity of the continuous sexual and violent attacks while sedated, and just not caring much at all about it while being careful not to incriminate himself given he was well aware of [the Ugly business from twenty-five years previous](../2000-to-2010/2001.md#leaving-amsterdam).
 - Did Paul have a subscription to my sedated sex-slave stardom, or know someone who did who told him all about it?
 - Was *going mad* a betting outcome for me for the porn-addicts worldwide?
 - Seems likely.

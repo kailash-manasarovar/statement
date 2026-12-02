@@ -355,7 +355,7 @@ function googleTranslateElementInit() {
 - Trish or whoever (via the `@january_myth` account) informs me the twin trumpet-teacher brothers can't make the walk because they don't want to be photographed.
 - This is where I was at with my manipulated and very faulty understanding of everything that had happened to me by October 2024.
 - In my perma-spiked-high perception, there was still only one trumpet teacher I loved, but he had a twin brother that [I'd seen in the street](../2023/december.md#the-trumpet-teacher-has-a-brother).
-- This faulty understanding is further reinforced by [the angel picture](../2000-to-2010/2001.md#memories-of-the-past-triggered-on-x) soon to be posted on X, which will remind me of [something even more startling and related](../2000-to-2010/2001.md#amsterdam).
+- This faulty understanding is further reinforced by [the angel picture](../2000-to-2010/2001.md#memories-of-the-past-triggered-on-x) soon to be posted on X, which will remind me of [something even more startling and related](../2000-to-2010/2001.md#leaving-amsterdam).
 - After I pass the Mena restaurant, I see a family out walking with a young person (clearly part of the trans cult) who looks very unwell.
 - I wonder if they've been taking puberty blockers, and it looks like they may have even had top surgery.
 - They all look very sad.

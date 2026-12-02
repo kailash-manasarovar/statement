@@ -752,7 +752,7 @@ function googleTranslateElementInit() {
 - They all leave quickly, as if my physical presence is somehow appalling to them.
 - Could it be guilt?
 - Many of the other men did the same to me that week. It was like they gulped and went silent whenever I turned up next to them conscious and tried to speak to them. 
-- It reminds me of another occasion at my apartment, back in 2001, when we'd had a bunch of "mates" around for drinks.. but this was just a couple of months [after Ugly in Amsterdam](../2000-to-2010/2001.md#amsterdam).
+- It reminds me of another occasion at my apartment, back in 2001, when we'd had a bunch of "mates" around for drinks.. but this was just a couple of months [after Ugly in Amsterdam](../2000-to-2010/2001.md#leaving-amsterdam).
 - The next morning, when I woke up everyone had left before I got up, which in retrospect is very weird and implies guilt.
 - I wonder if you got some footage of that "date" too Ugly?
 - One man stays behind to talk to me, the restaurant is empty now.
