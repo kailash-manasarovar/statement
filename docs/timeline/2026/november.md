@@ -46,3 +46,5 @@ function googleTranslateElementInit() {
 - I notice some pierce wounds on my belly and in my groins which are a mess from piercings over these years.
 - I have no human rights anywhere in the world.
 - Who has my children?
+- Are they just waiting for me to die?
+- It's not happening. Remember.
