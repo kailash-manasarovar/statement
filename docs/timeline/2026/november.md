@@ -45,6 +45,6 @@ function googleTranslateElementInit() {
 - The painters are working in the room opposite, except they're not painters. They show me the room - the spies like me a little you see - and it's all set up like an operating room.
 - I notice some pierce wounds on my belly and in my groins which are a mess from piercings over these years.
 - I have no human rights anywhere in the world.
-- Who has my children?
+- Who has my children apart from perverts and porn-addicts and pornographers?
 - Are they just waiting for me to die?
 - It's not happening. Remember.
