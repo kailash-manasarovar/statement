@@ -43,8 +43,17 @@ function googleTranslateElementInit() {
 - In the second week, the air vent system on the whole floor section was filtered and cleaned, a huge job.
 - They did exactly the same the following week.
 - The painters are working in the room opposite, except they're not painters. They show me the room - the spies like me a little you see, a lot more than their bosses know - and it's all set up like an operating room.
-- I notice some pierce wounds on my belly and in my groins which are a mess from piercings over these years.
+- I notice some pierce wounds on my belly and in my groins, which are a mess from piercings over these years.
 - I have no human rights anywhere in the world.
 - Who has my children apart from perverts and porn-addicts and pornographers?
 - Are they just waiting for me to die?
 - It's not happening. Remember.
+
+### CIA
+
+- The litmus test of the spy bosses being CIA is if they spray your supplements in Immodium.
+- It's in the handbook.
+- They did it.
+- Mousse attack.
+- Idiots.
+- They're dust.
