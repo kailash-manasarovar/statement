@@ -248,6 +248,10 @@ However, I am aware of growing international support for my endeavors; and a sol
 
 [![My CV](content/images/cv.png)](content/documents/CV_2025_CV.pdf)
 
+- Significantly, there were three short contract roles coming in quick succession in 2018 where I was hired for the sole purpose of sedating-and-raping: Capita, Goldman Sachs, and Adaptive.
+- I excluded the two of these from my CV.
+- It is likely the final one of the series, as it were, at Adaptive included deliberate manipulation towards suicide once they were finished with me.
+
 ## Lorraine Blackbourn should be alive today
 
 - Lorraine Blackbourn committed suicide in July 2021; just before I was lured back to Dénia for a short holiday.
