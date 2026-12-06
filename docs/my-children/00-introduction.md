@@ -1,7 +1,10 @@
 # Introduction
 
-- This section was going to be a new website about my stolen children but I decided to add it all in here instead.
-- It's a bit of a mess. I'll get around to tidying it up soon.
+!!! danger
+    - This section is like a scrapbook at the moment.
+    - As I receive info, I'm adding it, so it's a mess.
+    - I'll get round to sorting it shortly.
+    - Thank you for your patience.
 
 ## Lockerbie
 

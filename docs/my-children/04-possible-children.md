@@ -1,5 +1,11 @@
 # Possible children
 
+!!! danger
+    - This section is like a scrapbook at the moment.
+    - As I receive info, I'm adding it, so it's a mess.
+    - I'll get round to sorting it shortly.
+    - Thank you for your patience.
+
 - A lot of these children look so similar, like siblings.
 - Please help now, these kids don't have time while the people looking after them are more interested in the fact their mother is the most famous sedated rape-porn star in the world.
 
