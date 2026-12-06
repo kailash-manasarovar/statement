@@ -94,6 +94,13 @@
 - I suppose he was initially made for porn, then when it got around I was even more "special" than just the most famous rape-victim in the world... God knows. God help him.
 - I pray he's safe now.
 
+## Me and my mum lookalike
+
+- I heard she comes from eggs stolen in 2007 while I was living in Cami Llavador.
+- And there are two more from that period.
+
+![Me and mum](../my-children/my-children/me-and-mum.jpg)
+
 ## Ruth
 
 - A tiny baby, conceived in or around May 2024, in Bali.
