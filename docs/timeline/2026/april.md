@@ -253,7 +253,7 @@ function googleTranslateElementInit() {
 ### She reminds me of my mother
 
 - I have a massive memory fly in during the first week where all the attendees were pretty cool and loving.
-- It's from [the first course I did with Steve](../2011-to-2020/2020.md#she-reminds-me-of-my-mother) when I was perplexed about why Steve's slides had this seagull in them.
+- It's from [the first course I did with Steve](../2020/2020.md#she-reminds-me-of-my-mother) when I was perplexed about why Steve's slides had this seagull in them.
 - I was so obsessed with these incongruent photos at the time I actually asked him, in amongst nearly a hundred professional psychotherapists asking very normal questions, why he had a photo of a seagull in his slides.
 - He answered that the seagull had been following him around in Dublin in a park, and the bird had reminded him of his mother.
 - I was amazed to remember this, and thought about [the tears from March 2023](../2023/march.md#dreaming-of-the-trumpet-teacher) and wondered if I'd channeled the man's mother at that moment...
@@ -345,7 +345,7 @@ function googleTranslateElementInit() {
 ### I want to murder Trump
 
 - I'm sitting with a group of them at tea on Friday 24th April.
-- One of them, Dennis, reminds me that [the very first man I ever met at Steve's things back in 2020 was called Dennis](../2011-to-2020/2020.md#transforming-touch).
+- One of them, Dennis, reminds me that [the very first man I ever met at Steve's things back in 2020 was called Dennis](../2020/2020.md#transforming-touch).
 - A woman is speaking about Trump.
 - She says, forcefully, that she wants to murder him. And she means it too, it sounds like.
 - I was thinking, that's a bit strong.. I was shocked actually.. even more so because no-one else at the table disagreed with her and they're all supposed to be healers.

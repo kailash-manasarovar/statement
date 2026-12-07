@@ -410,7 +410,7 @@ function googleTranslateElementInit() {
 
 ## Transforming Touch in Galway, Ireland
 
-- It's the first Transforming Touch course I've taken in person since [February 2020 in Cork](../2011-to-2020/2020.md#transforming-touch).
+- It's the first Transforming Touch course I've taken in person since [February 2020 in Cork](../2020/2020.md#transforming-touch).
 - I'm utterly traumatized from my experience over the last six months, and especially over the last week.
 - I don't bring my connected devices so I cannot use my own Twitter account.
 - I do have my mobile phone, however.

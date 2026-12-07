@@ -364,7 +364,7 @@ function googleTranslateElementInit() {
 - I wake up devastated, my heart thumping to the same rhythm as the music in a car parked outside the house.
 - Close to the end of the dream I had also sensed two men in my bedroom and one of them is putting something up my rear end while I'm lying on my right side.
 - I get up and email my mother to see if she is OK.
-- (Incidentally, I annoyed them over a month later in Jerusalem by mentioning [Kathleen Love](../2011-to-2020/2020.md#kathleen-love) and right after I did so, when I went for a walk, people kept walking past me suggesting my mother was having a heart attack... fatuous, like someone else said, unnecessary, time-wasting).
+- (Incidentally, I annoyed them over a month later in Jerusalem by mentioning [Kathleen Love](../2020/2020.md#kathleen-love) and right after I did so, when I went for a walk, people kept walking past me suggesting my mother was having a heart attack... fatuous, like someone else said, unnecessary, time-wasting).
 - I'm hoping at the time she'll reply and tell me my dad's been arrested, but she doesn't, she replies they're all well.
 - My bottom feels like something strange happened - I *never* felt like this in Dénia. I think they must apply numbing creams or something - and I have excessive gas for a couple of days too.
 - Next morning God speaks directly to my captors, and says: *you stupid idiots*.

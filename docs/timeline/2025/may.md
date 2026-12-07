@@ -324,7 +324,7 @@ function googleTranslateElementInit() {
 - *Oh, you're kind,* he says a little surprised.
 - He then tells me they already decided to fire her, and this has already happened, and he's now got Roisin on WhatsApp giving him a hard time constantly, lying about stuff, and it all sounds a bit fraught.
 - I'm a little surprised to be honest.
-- I knew Roisin from [the first course I attended in Cork](../2011-to-2020/2020.md#transforming-touch) in February 2020.
+- I knew Roisin from [the first course I attended in Cork](../2020/2020.md#transforming-touch) in February 2020.
 - I had no issue with Roisin at all but I did notice her energetic boundaries were miniscule, I could practically mind-read with her. 
 - She had expressed a desire to move to Spain with her husband one time, and I told her not to, that it was a bad idea as it is dangerous for foreign women and children with porn-gangs now operating freely in schools.
 - I had written to her and Yvonne too, a couple of times I was in a panic expecting to be murdered at any moment, explaining that I was being drugged and poisoned by criminal gangs in Dénia, Spain who were murdering women.
@@ -338,7 +338,7 @@ function googleTranslateElementInit() {
 - I say transvestitism is a fetish.
 - He's speechless with rage, and says *what about trans men* but it's such a huge topic and he's furious already so we don't speak about it again.
 - But he remains angry with me, and he snipes at me all day.
-- At lunch he says something I find quite threatening about [Kathleen Love](../2011-to-2020/2020.md#kathleen-love), a woman who used to assist Steve; that she's disappeared, and he thinks she's dead.
+- At lunch he says something I find quite threatening about [Kathleen Love](../2020/2020.md#kathleen-love), a woman who used to assist Steve; that she's disappeared, and he thinks she's dead.
 - He gives me this information utterly non-contextually outside of being angry with me; i.e. no run up, and no further thoughts once said.
 - At the end of the day, Mrs Wasserman, Steve and I are walking back towards the hotel and he says something *political* again, and I say something back.. maybe about suicidal empathy, not sure.. and he goes ballistic and storms off.
 - Mrs Wasserman and I are dumbfounded!

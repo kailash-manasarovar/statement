@@ -462,7 +462,7 @@ function googleTranslateElementInit() {
 - An agent says the name of a family member of mine very loudly so that I will hear it.
 - I hear it and think immediately of his grandfather who I knew pretty well but who is long dead.
 - And then I remember that the grandson has the same name.
-- And then I remember I had seen him in Belfast in 2020 outside [Queen's Sports Centre](../2011-to-2020/2020.md#queens-sports) while I was living at the Obel Tower.
+- And then I remember I had seen him in Belfast in 2020 outside [Queen's Sports Centre](../2020/2020.md#queens-sports) while I was living at the Obel Tower.
 - I had been going to water aerobics.
 - Is that why they were all downhearted?
 - I was devastated to hear this.
