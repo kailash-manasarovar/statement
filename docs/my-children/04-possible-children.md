@@ -10,29 +10,6 @@
 - A lot of these children look so similar, like siblings.
 - Please help now, these kids don't have time while the people looking after them are more interested in the fact their mother is the most famous sedated rape-porn star in the world.
 
-## Me and Steve Terrell's?
-
-![Me and Steves](my-children/me-and-steve-terrell.jpg)
-
-- I bet there's a few.
-- Interesting location: https://www.facebook.com/brittany.russell.5243
-
-## Eight abortions stopped
-
-- Were they scheduled and stopped because of my emails?
-- I hope so.
-- Now can we get the permanently in-danger ones to safety please as a matter of urgency. F**k the law.
-
-## Rumi/Gabriel with MONSTER parents
-
-- The man involved in all this - Alaska-based, interesting - looks like [the man in this profile](#is-she-one-of-my-children).
-
-## A baby born to the German woman on the Loka Yoga YTT course 
-
-- 25th October 2026.
-- And also a suggestion that she was murdered (drowned maybe).
-- This means the buyer was probably on the course (there was one other woman who could've been pregnant, the British blond woman) and I expect it was the Arabian princess who was just married with an Arabian tech mogul apparently
-
 ## Is she one of my children?
 
 - She has my eyebrows.
@@ -63,6 +40,38 @@
 - Here's one being trained for rape-porn apparently, just like her mum was.
 
 ![Rape-porn training](my-children/porn-training-of-a-baby.png)
+
+## Antonio's daughter
+
+![Antonio's daughter](my-children/antonios-daughter.jpg)
+
+- It is my understanding that, on American orders, Antonio's daughter was murdered by the porn-gangs of Dénia.
+- As soon as I have more information on this I will add it.
+- This is a photo of her they posted in the trenches online. They have given her giant boobs and painted lipstick on her. This is what they're like - totally inconceivable murderously lost and utterly protected at the highest level. Perhaps, like all double-edged swords, they'll change direction very suddenly and unexpectedly. I'll pray for that.
+
+## Eight abortions stopped
+
+- Were they scheduled and stopped because of my emails?
+- I hope so.
+- Now can we get the permanently in-danger ones to safety please as a matter of urgency. F**k the law.
+
+## Rumi/Gabriel with MONSTER parents
+
+- The man involved in all this - Alaska-based, interesting - looks like [the man in this profile](#is-she-one-of-my-children).
+
+## Me and Steve Terrell's?
+
+![Me and Steves](my-children/me-and-steve-terrell.jpg)
+
+- I bet there's a few.
+- Interesting location: https://www.facebook.com/brittany.russell.5243
+
+## A baby born to the German woman on the Loka Yoga YTT course 
+
+- 25th October 2026.
+- And also a suggestion that she was murdered (drowned maybe).
+- This means the buyer was probably on the course (there was one other woman who could've been pregnant, the British blond woman) and I expect it was the Arabian princess who was just married with an Arabian tech mogul apparently
+
 
 ## This one's got my teeth
 
