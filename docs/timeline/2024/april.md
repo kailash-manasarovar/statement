@@ -10,7 +10,7 @@ function googleTranslateElementInit() {
 
 ## Yoga in Alicante
 
-- Not sure I mentioned this before but I signed up for an Iyengar yoga class in Alicante in maybe April 2024 (not sure when this could have been, pre-Bali for sure, pre-ABSOLUTE-TERROR for sure, possibly early as Feb 24..), with [Roberto's](../2011-to-2020/2011.md#roberto-from-alicante-and-catalina) teacher, a famous Iyengar teacher that everyone knows in Spain.
+- Not sure I mentioned this before but I signed up for an Iyengar yoga class in Alicante in maybe April 2024 (not sure when this could have been, pre-Bali for sure, pre-ABSOLUTE-TERROR for sure, possibly early as Feb 24..), with [Roberto's](../2011-to-2019/2011.md#roberto-from-alicante-and-catalina) teacher, a famous Iyengar teacher that everyone knows in Spain.
 - He knew who I was, I could tell when I went to speak to him.
 - He gulped.
 - He could hardly speak to me; he looked so worried about me talking to him.

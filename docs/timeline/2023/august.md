@@ -148,7 +148,7 @@ function googleTranslateElementInit() {
 [![Offers of healing, promise of friends](../../content/tweets/august-comms/offers-of-healing-promise-of-friends-3.png)](https://x.com/1FRGVN/status/1691010959555379200)
 
 - Curiously, the tweets seem to have been deleted on the backend (time-of-writing September 2026) and not by me.
-- I started referring to the upcoming 4th year of professional studies as season 3. Season 2 was the trumpet teacher debacle and season 1 was the [first attempt to control me in 2014](../2011-to-2020/2014.md#meeting-domingo-lopez-cano-at-the-conservatory-audition).
+- I started referring to the upcoming 4th year of professional studies as season 3. Season 2 was the trumpet teacher debacle and season 1 was the [first attempt to control me in 2014](../2011-to-2019/2014.md#meeting-domingo-lopez-cano-at-the-conservatory-audition).
 
 - This post below blew my mind a little. The pic on the last post of the thread came up on a random gif selection, but I don't believe it was random at all. The character here actually looks gaunt and unwell just like Domingo. 
 
@@ -482,7 +482,7 @@ function googleTranslateElementInit() {
 - I told the UK recruiter I was not interested because I believed it was a scam and I gave the background that I was being cyber-stalked and probably hacked at that time.
 - You can confirm with him: Morgan McCarthy @ Spectrum Search, although Morgan McCarthy no longer exists on LinkedIn!
 - The one-page release website never moved into a released stage, and I checked regularly for months afterwards. Now the URL is dead.
-- At the time, I didn't relate any of this to previous experiences that I had forgotten completely, such as [interviewing for a company where I'd be looking at genitals all day long](../2011-to-2020/2016.md#march) in Alicante.
+- At the time, I didn't relate any of this to previous experiences that I had forgotten completely, such as [interviewing for a company where I'd be looking at genitals all day long](../2011-to-2019/2016.md#march) in Alicante.
 - The man that interviewed me at that time ended up being [one of the *trumpet teachers*](../../crimes/protagonists/vidal-sastre.md#5-dark-thick-curly-haired-deep-set-man).
 - It seems like the porn-gangs have not only infiltrated the school system in Spain, but they've also brushed their processes up and are infiltrating the working world in which *any woman doing a job search* could be targeted and she wouldn't suspect a thing.
 - Here's the recruiter's [replies to me on LinkedIn](../../content/documents/emails/Torus-email-to-recruiter.pdf).

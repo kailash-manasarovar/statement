@@ -269,7 +269,7 @@ function googleTranslateElementInit() {
 ## Confirmation mousses up India's arse even in Israel
 
 - On the 23rd, I saw a vision of Kailash while I was at the Wall.
-- I also remembered meeting the couple who had family on the Air India flight with [guruji in Rishikesh in October 2019](../2011-to-2020/2019.md#hanuman-puja-with-guruji-in-rishikesh).
+- I also remembered meeting the couple who had family on the Air India flight with [guruji in Rishikesh in October 2019](../2011-to-2019/2019.md#hanuman-puja-with-guruji-in-rishikesh).
 - So much was coming up, I couldn't possibly relate it all in one go.
 - One day in Jerusalem, I suggest to my online friends that squirrel and I might do well in India because if the mousses are controlling everyone, at least me and him might stand a chance together rather than alone against all odds.
 - I talk a lot like this online (I never save these things, but they always know) ...

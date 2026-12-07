@@ -187,7 +187,7 @@ function googleTranslateElementInit() {
 - In fact, the expectation that I might be murdered at any moment, anywhere I am in the world, has been ongoing since October 2024, peaking again in July 2025, and really only disappeared completely a day or two ago after reaching Part II of my seven-year long study of A Course in Miracles' workbook lessons where I've been doing a lesson a week since I moved to Dénia in February 2022.
 - Honestly, to have made it to Part II in one piece, and a way better piece than when I started, is a miracle of miracles!
 - Every day at the Poolsawat beach restaurant a man turns up with a woman.
-- He looks exactly like [Roberto from Alicante](../2011-to-2020/2011.md#roberto-from-alicante-and-catalina), except he's much smaller in height.
+- He looks exactly like [Roberto from Alicante](../2011-to-2019/2011.md#roberto-from-alicante-and-catalina), except he's much smaller in height.
 - I also wonder if these two are friendly.
 - I guess I was getting everything mixed up, or not.
 - It was all so stressful, and I was still being drugged, somehow.
@@ -459,7 +459,7 @@ The woman in the pic above I believe is the [innocent lady groomed into porn](au
 
 ### Two women dressed to remind me of Lauren Ott's profile pic
 
-- Her private number mobile profile pic with [her and her mate out clubbing](../2011-to-2020/2016.md#theyve-hacked-lauren-otts-phone-and-added-her-private-number-to-my-contact-list), dressed up to the nines.
+- Her private number mobile profile pic with [her and her mate out clubbing](../2011-to-2019/2016.md#theyve-hacked-lauren-otts-phone-and-added-her-private-number-to-my-contact-list), dressed up to the nines.
 - There they were, a couple of rooms away, or bumping into me on the stairs.
 
 ### Desa's mate from Pinder in Scarborough

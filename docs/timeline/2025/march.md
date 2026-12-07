@@ -138,7 +138,7 @@ function googleTranslateElementInit() {
 - Susan and I spend some time talking over drinks at the party later that evening.
 - She tells me she would be a pearly queen if they still existed as they are her ancestors.
 - I'm quite impressed.
-- I have forgotten Susan owns an X account which *significantly* repeated a phrase from my [2015 North London rape-gang sexual abuse statement](../2011-to-2020/2015.md#statement-to-the-metropolitan-police) as I was tweeting about it, on December 5th, Winston May's birthday, in 2024, when I was being battered endlessly online by criminals communicating with law enforcement.
+- I have forgotten Susan owns an X account which *significantly* repeated a phrase from my [2015 North London rape-gang sexual abuse statement](../2011-to-2019/2015.md#statement-to-the-metropolitan-police) as I was tweeting about it, on December 5th, Winston May's birthday, in 2024, when I was being battered endlessly online by criminals communicating with law enforcement.
 
 ![Are you OK](../../content/images/are-u-okay.png)
 
@@ -214,7 +214,7 @@ function googleTranslateElementInit() {
 - The interrogator reminds me of someone, but I don't place it for a few weeks...
 - Then it comes.
 - It's Domingo.
-- The whole scene reminded me of the time Domingo and I went out for dinner at the Japanese restaurant in Dénia in 2014 (just before [he came to London](../2011-to-2020/2014.md#domingo-lopez-cano-visits-london-with-me) and my dad seemed to, gulp, recognize him) and he kind of *performed* for the people sitting around the table, as if he knew them, and they had to respect him, even though his loud behavior was terribly ignorant.
+- The whole scene reminded me of the time Domingo and I went out for dinner at the Japanese restaurant in Dénia in 2014 (just before [he came to London](../2011-to-2019/2014.md#domingo-lopez-cano-visits-london-with-me) and my dad seemed to, gulp, recognize him) and he kind of *performed* for the people sitting around the table, as if he knew them, and they had to respect him, even though his loud behavior was terribly ignorant.
 - The way Domingo spoke at that time was as if everyone had no choice but to listen to him, and smile, and agree, and that was exactly what I was seeing at the Red Lion.
 - Who was this overbearing, slightly camp 50-year-old white man with a moustache presiding over a table of British Muslim Asian men who may well have been second-generation Pakistanis?
 - And why did they sit right beside us instead of in one of the more private areas elsewhere? The whole pub was empty!
@@ -236,7 +236,7 @@ function googleTranslateElementInit() {
 - When I saw him in January for training in Dublin, I asked him if he needed an assistant for Israel.
 - He said yes.
 - So, delighted, I immediately made my travel arrangements.
-- I hadn't visited Israel since 2012 when [I fell in love with the country and its people](../2011-to-2020/2012.md#tiferet-square).
+- I hadn't visited Israel since 2012 when [I fell in love with the country and its people](../2011-to-2019/2012.md#tiferet-square).
 - It's Purim too.
 - At the last minute, Steve has to cancel his course because of health issues.
 - I'm unable to cancel my travel plans and it's not clear when he's rescheduling, so I go on my own and have a blissful time wandering around Jerusalem and taking it all in; visiting The Wall every day and praying.

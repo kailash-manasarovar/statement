@@ -43,7 +43,7 @@ function googleTranslateElementInit() {
 - I made a note of this on the account photo, also mentioning that he somehow reminded me of the gardener at Cami Llavador, someone Lorraine knew very well (had gone to school with I believe).
 - Yesterday, driving through Soulom on my way back home from shopping, the man was standing facing me at the area where there's usually a chip van.
 - He was with a group of people.
-- The man has [that squirrel look](../2011-to-2020/2013.md#daniel) but he's fairer and fatter-faced. 
+- The man has [that squirrel look](../2011-to-2019/2013.md#daniel) but he's fairer and fatter-faced. 
 - Yesterday evening, another couple of odd men I sort of maybe recognize are pointed out to me out-of-context on an Anne Frank Facebook group.
 - Are they up from Dénia to finish me off? I think they wanted me to think that.
 - My guess is they're not the only ones who want rid of me.
@@ -117,7 +117,7 @@ function googleTranslateElementInit() {
 
 - This was the first time I saw one of the CIA's Snoopy AI videos.
 - It was impressive.
-- Woodstock plays the trumpet and wears [the hat we've just discussed the trumpet teacher wearing in 2013](../2011-to-2020/2013.md#daniel) and Paul van Gelder wearing in 2014.
+- Woodstock plays the trumpet and wears [the hat we've just discussed the trumpet teacher wearing in 2013](../2011-to-2019/2013.md#daniel) and Paul van Gelder wearing in 2014.
 - Snoopy is a writer and the cartoon is all about how these two are friends but they argue a lot and about how Snoopy brings everyone together, is a land shark, and all sort of specific stuff from my story.
 - The two solve their differences with drinking big jugs of beer together on top of Snoopy's dog house.
 - In Bali, they create tons of these Snoopy videos.

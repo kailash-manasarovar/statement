@@ -63,7 +63,7 @@ function googleTranslateElementInit() {
 
 ### AirBnB and setup takedown teams
 
-- I remember when [Marianne visited me in Lourdes in 2014](../2011-to-2020/2014.md#marianne-from-the-uk-acim-community) and she advised me to stay in AirBnBs; these will be good for you, she said.
+- I remember when [Marianne visited me in Lourdes in 2014](../2011-to-2019/2014.md#marianne-from-the-uk-acim-community) and she advised me to stay in AirBnBs; these will be good for you, she said.
 - I'm certain she had no idea she was instructed to suggest this for egg-extraction-porn; the privileged spy men having bored of the baby-rape.
 - Now I guess it's the free for all terrorizing women across the world... what else might they be doing? This was 12 years ago.
 - Anyway, I thought that's a strange thing to say at the time. Why? Why would such accommodation be good for me?
@@ -134,7 +134,7 @@ function googleTranslateElementInit() {
 - A man is walking towards me. He's wearing a Trump t-shirt.
 - As he passes me, he sticks his tongue out lasciviously and starts pretending to lick all around; it's a sexual reference and he's doing it so I see him.
 - I email or maybe in the trenches I mention how I remember telling mum one time that "I think Trump was there". A very vivid memory of having said that, but no idea when it was.
-- Later, I realize it could have been at [the Apprentice audition](../2011-to-2020/2019.md#the-apprentice-audition) in January 2019 when I started to have a massive panic attack after standing in the queue for hours, quietly politely chatting to people, it was a MASSIVE panic attack.
+- Later, I realize it could have been at [the Apprentice audition](../2011-to-2019/2019.md#the-apprentice-audition) in January 2019 when I started to have a massive panic attack after standing in the queue for hours, quietly politely chatting to people, it was a MASSIVE panic attack.
 - I was then explaining to myself and my therapist - who seemed to know more about me than I did - that this was part of my general state at the time - but it was EXTREME so very noticeable and I never had it before or after either, so unique in its intensity.
 - It'll be documented. I think I might have seen a shadowy version of it in Bali.
 - On my last day of the baths, the sanctuary police have arrested this man and are sitting on him restraining him.

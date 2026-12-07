@@ -62,7 +62,7 @@ function googleTranslateElementInit() {
 - Firstly, and importantly, Taryn tells us that she and Yann her boyfriend (a Frenchman who worked as a paramedic in Alicante - he's keen I know this) met on Tinder, then LinkedIn - they're keen I know this.
 - One of the other teachers reminds me of the acting students on my first degree course in Performing Arts. She's performing. 
 - There's a Scottish woman teaching some classes on the course and her name is Stella.
-- Stella studied ashtanga yoga in Euston, like [Natalia had, fellow porn-gang target in Dénia](../2011-to-2020/2015.md#nati-de-prati-yoga-teacher-and-porn-gang-target-just-like-me), who I have written about extensively in this police statement as having had the same experience as me with the porn-gangs of Dénia.
+- Stella studied ashtanga yoga in Euston, like [Natalia had, fellow porn-gang target in Dénia](../2011-to-2019/2015.md#nati-de-prati-yoga-teacher-and-porn-gang-target-just-like-me), who I have written about extensively in this police statement as having had the same experience as me with the porn-gangs of Dénia.
 - Natalia had been studying yoga with Hamish in Euston, right up until she moved to Dénia.
 - I was always wondering what brought her to that region of Spain, and have been very suspicious that it was connected to the North London gangs who have been making billions on us for decades, but I didn't have a solid lead.
 - Until Stella.
@@ -500,7 +500,7 @@ function googleTranslateElementInit() {
 
 - This image is now [in online search by formal and allegedly un-shadowy law-enforcement teams](#the-justice-defense-fund-reach-out).
 - I do remember the last time I really felt slim like that was in [Madrid in May 2024 just before Bali](../2024/may.md#bali) when I bought some small-size jeans which I now billow out of.
-- I wonder if the poisoning with intent to kill began straight after, and I started to develop inflammation around my liver area at that time which suddenly made my yoga practice deteriorate and has similarities to [Maria's horrific experiences in Dénia too](../2011-to-2020/2015.md#vipasana-maria).
+- I wonder if the poisoning with intent to kill began straight after, and I started to develop inflammation around my liver area at that time which suddenly made my yoga practice deteriorate and has similarities to [Maria's horrific experiences in Dénia too](../2011-to-2019/2015.md#vipasana-maria).
 - Or could multiple pinhole surgeries since April 2025 - where my abdomen would have been repeatedly filled with CO2 gas - have caused this?
 
 #### I hear myself having an orgasm, or am I shouting for help?

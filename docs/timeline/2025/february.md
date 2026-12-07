@@ -552,7 +552,7 @@ Anyway. With the best. Tell your team to come into the office pls.
 - Interestingly, Malta is where [Qredo](../2021/march.md#qredo) are based.
 - Paul knows Anita Diamond too and often talks about her, how she was bullied by another girl (but he's actually talking about me, it was very boring of him to do that...).
 - Anyway.
-- My view is that Paul's insistence on us going swimming was so that he could make a bit of money "pimping" me out, as it were, just like [Ray did](../the-90s/1996.md#ray-archer) in the 90s, or my dad and brother even, just like [Sandra, cat-porn star,](../2011-to-2020/2014.md#sandra-rita-diaz) did in Lourdes and her insistence I visit and stay with her in Paris, and just like [Janet my election volunteer's](../2024/june.md#so-janet) insistence I stay with her in North London.
+- My view is that Paul's insistence on us going swimming was so that he could make a bit of money "pimping" me out, as it were, just like [Ray did](../the-90s/1996.md#ray-archer) in the 90s, or my dad and brother even, just like [Sandra, cat-porn star,](../2011-to-2019/2014.md#sandra-rita-diaz) did in Lourdes and her insistence I visit and stay with her in Paris, and just like [Janet my election volunteer's](../2024/june.md#so-janet) insistence I stay with her in North London.
 - I was making so much money for porn-world, everyone thought they'd try and get a share in it.
 - Malta was likely North London's finest's attempt to get me back making money on the porn-networks as soon as possible; the porn-gangs having lost one of their most lucrative revenue streams, unconscious, naked, raped-and-humiliated me.
 - They made an international rape-porn star of me, didn't they, which put me in constant danger everywhere I went in the world!
@@ -662,7 +662,7 @@ Anyway. With the best. Tell your team to come into the office pls.
 
 ## Michelle (I'm not being funny, but) Gordon
 
-- I already wrote about [meeting Michelle Gordon in 2010](../2011-to-2020/2013.md#richard-recommends-hot-yoga-taryn-and-michelle-gordon-are-there), just after I returned from India where I had been starring without my knowledge in [a month-long porn special with Jitendra Das](../2000-to-2010/2010.md#jitendra-das-yoga-teacher-porn-star).
+- I already wrote about [meeting Michelle Gordon in 2010](../2011-to-2019/2013.md#richard-recommends-hot-yoga-taryn-and-michelle-gordon-are-there), just after I returned from India where I had been starring without my knowledge in [a month-long porn special with Jitendra Das](../2000-to-2010/2010.md#jitendra-das-yoga-teacher-porn-star).
 - We had taken a Bikram hot-yoga class together in Old Street - possibly taught by [Taryn from Loka Yoga](../2026/july.md#loka-yoga) - and I believe it was her invitation; although I spoke with Richard Freed about the experience later too.
 - Michelle Gordon is an old school friend from Christ Church North Finchley and at the time she was working for Deutsche Bank or similar.
 - We had a coffee and a chat after the class in Angel Islington.

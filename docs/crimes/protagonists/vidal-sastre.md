@@ -52,7 +52,7 @@ The chances of me being one of the eldest victims in the conservatory system (th
 - My view is that North London criminal gangs have made sure that police forces are shown this sort of content, keeping the police complicit and the gangs safe, and creating monsters of some policemen at the same time.
 - Victims might even start off in consenting porn before they're moved onto the brain-damage programs which require access to the water supply in their homes to apply poisons and intense drugging.
 - It takes a good few years before the switcheroo brain-damage is sufficiently applied, which means the gangs will have multiple victims in preparation at any one time, even today.
-- If a target has a viable business/trade which brings more porn-fodder to the region, they'll let them live after they've finished the switcheroo (see [Natalia, recruited by the gangs in North London and lured to Dénia](../../timeline/2011-to-2020/2015.md#nati-de-prati-yoga-teacher-and-porn-gang-target-just-like-me)).
+- If a target has a viable business/trade which brings more porn-fodder to the region, they'll let them live after they've finished the switcheroo (see [Natalia, recruited by the gangs in North London and lured to Dénia](../../timeline/2011-to-2019/2015.md#nati-de-prati-yoga-teacher-and-porn-gang-target-just-like-me)).
 - If a target has money, the gangs may set up a fake relationship or marriage while training for the horse-porn begins.
 - My guess is even poverty won't save you in the region. I believe the gangs appetite for destroying women and children is insatiable and I suspect the poorer you are, the more likely you'll end up dead.
 - When the brain is sufficiently damaged, training for the horse porn consists in ramping up the drug and poisoning doses plus the usual manipulation, in-person and online, and at some moment they simply add a new member to the switcheroo group, which happens to be a horse.
@@ -109,7 +109,7 @@ The chances of me being one of the eldest victims in the conservatory system (th
 
 - But I know who he is now, so everything has changed rather marvelously again.
 - My belief is that, for the switcheroo scam to work effectively, there has to be a genuine attraction to one of the men - in the same way a woman is tricked into prostitution by a pimp who she "loves" - and this man supplied that role.
-- I believe this man is [Daniel who attended Elke's workshop in 2013](../../timeline/2011-to-2020/2013.md#daniel) and I believe he was given the role of sedated-victim's "caretaker" over the years 2013-2016 while I was being sedated and raped in my homes, and it's possible something inexplicable and miraculous happened between us at that time of which I have no conscious awareness.
+- I believe this man is [Daniel who attended Elke's workshop in 2013](../../timeline/2011-to-2019/2013.md#daniel) and I believe he was given the role of sedated-victim's "caretaker" over the years 2013-2016 while I was being sedated and raped in my homes, and it's possible something inexplicable and miraculous happened between us at that time of which I have no conscious awareness.
 - Certainly I was planning a curiously onomatopoeic new novel, *Grunt Work*, where the protagonist, a woman, falls in love with a ridiculously smart caretaker; I wrote a lot of notes about it online.
 - Perhaps the caretaker role is kind and gentle, and undresses and dresses a sedated victim and cleans her up and puts her to bed safely after being sexually brutalized.
 - Perhaps he sits with her or guides her around if she has to walk.
@@ -150,7 +150,7 @@ The chances of me being one of the eldest victims in the conservatory system (th
 - He called himself Mark and I believe that is his name.
 - I [found him attractive](../../timeline/2000-to-2010/2008.md#lorraine-blackbourn), sitting right in front of my desk. He was flirting very gently with me.
 - I was working for Lorraine Blackbourn at the time, and this Mark looked a lot like her husband who she hadn't yet left.
-- He was [the child trafficker giving instructions to a small boy in the street in 2015](../../timeline/2011-to-2020/2015.md#the-child-traffickers-instructions).
+- He was [the child trafficker giving instructions to a small boy in the street in 2015](../../timeline/2011-to-2019/2015.md#the-child-traffickers-instructions).
 - I remember seeing this man numerous times at the conservatory during the switcheroo scam, including but not limited to the following examples:
 
     - He was the man involved in [poisoning me by overdose](../../timeline/2023/january.md#serious-poisoning-at-chamber-music-class) with the doctor who had a class scheduled before ours, but only came twice. Numbers [2.](#2-a-dashing-good-looking-bit-thick-younger-man-with-more-hair-than-the-rest-of-them) and [3.](#3-the-brother-of-the-woman-working-at-mercadona) were also at this class.
@@ -207,8 +207,8 @@ The chances of me being one of the eldest victims in the conservatory system (th
 - I remember Samuel telling me about Gloria's brother Ivan, and how *terrible* he was.
 - I guess Ivan is a nickname, due to him being monstrous to women, children... pregnant women and babies.
 - I'm reliably informed by solid international sources that this man's name is Bruno.
-- He also appears to be the father of [Natalia's son](../../timeline/2011-to-2020/2015.md#nati-de-prati-yoga-teacher-and-porn-gang-target-just-like-me); who is also called Bruno.
-- I suspect he could also be the father of the [gloomy yoga teacher](../../timeline/2011-to-2020/2015.md#nati-de-prati-yoga-teacher-and-porn-gang-target-just-like-me); npc from Natalia's terror team back in 2015. Is her name Brunhilda?
+- He also appears to be the father of [Natalia's son](../../timeline/2011-to-2019/2015.md#nati-de-prati-yoga-teacher-and-porn-gang-target-just-like-me); who is also called Bruno.
+- I suspect he could also be the father of the [gloomy yoga teacher](../../timeline/2011-to-2019/2015.md#nati-de-prati-yoga-teacher-and-porn-gang-target-just-like-me); npc from Natalia's terror team back in 2015. Is her name Brunhilda?
 - He also appears to be the father of the daughter of [the innocent woman groomed into porn](../../timeline/2024/august.md#grooming-an-innocent-girl-into-porn-101) that I saw tons of photos of.
 - Bruno is a curiously Germanic name and I therefore wonder if he could be a descendent of Nazi war criminals who found safe-haven in Dénia and the surrounds after the second world war; a very open secret.
 
@@ -250,7 +250,7 @@ The chances of me being one of the eldest victims in the conservatory system (th
 - He knew I'd recognize him as *trumpet teacher*.
 - My view today is that whenever he did this, he was about to enter, or just had been in my apartment while I was sedated. A few times I saw men that looked just like him in cars outside my apartment, but I never mistook any of them for the trumpet teacher. I knew they were relations though. Some of them were driving flash cars. I expect these men had been in my home too. I'd remember them as well as this man.
 - He was one of the men in the bar with [Brian in Amsterdam in 2001](../../timeline/2000-to-2010/2001.md#leaving-amsterdam) and in one of the cars the next morning. I may have told him he was greasy before going unconscious in the bar and being led back to our room.
-- This man also [interviewed me online for a job where I would be looking at genitals all day](../../timeline/2011-to-2020/2016.md#march) in 2016, and I saw him in the town not long after.
+- This man also [interviewed me online for a job where I would be looking at genitals all day](../../timeline/2011-to-2019/2016.md#march) in 2016, and I saw him in the town not long after.
 - At the time, he told me his name was Viktor, but I suspect his name is Dani for some reason.
 - This man, and the previous one, are the man (men) I gave [the nickname Vigas](../../timeline/2024/august.md#interview-with-the-hacker) to when nothing made any sense.
 - I suspect he ran the [Beams grooming account](../../timeline/2024/may.md#beams) which connected with me just after [intense drugging and sexual-training](../../timeline/2024/april.md#drugged-in-the-street-by-denia-gypsies) right before I left for Madrid on my way to attending the [Bali work event with my employer Polygon Labs](../../timeline/2024/may.md#bali).

@@ -292,7 +292,7 @@ function googleTranslateElementInit() {
 
 ### Ritzy's with Geetha and Winston May
 
-- I'm not sure if this is in my [2015 police statement about the Tottenham rape-gangs](../2011-to-2020/2015.md#statement-to-the-metropolitan-police).
+- I'm not sure if this is in my [2015 police statement about the Tottenham rape-gangs](../2011-to-2019/2015.md#statement-to-the-metropolitan-police).
 - I guess it probably is given the need to "remind" me of it.
 - Anyway, this event is interesting because of how they treated Geetha - a black and posh little girl from the suburbs - versus how they treated me - exactly the same but white and with an evil father everyone wanted to get back at.
 - Geetha and I, together without anyone else, went to Ritzy's nightclub on a Wednesday night.
@@ -310,7 +310,7 @@ function googleTranslateElementInit() {
 - I meet Paul at Madrid airport.
 - He looks like an Ouderkerk ghoul, like someone who has chosen drugs over food for many years, like someone who does a lot of seriously hard drugs all the time.
 - He's borrowed clothes from the man he is apparently living with (it's a lie, he lives in his car) and it looks like the man leant him rags.
-- He reminds me of [how Busby, Winston May's rape-gang partner, looked outside the Rape Crisis centre in Hornsey in 2017](../2011-to-2020/2017.md#rape-crisis-hornsey).
+- He reminds me of [how Busby, Winston May's rape-gang partner, looked outside the Rape Crisis centre in Hornsey in 2017](../2011-to-2019/2017.md#rape-crisis-hornsey).
 - I tell Paul he looks like a beggar man.
 - The day before I meet Paul at the airport, I collected the car which I had parked in car park B close to departures.
 - My car was at the airport garage in Madrid for two months.
@@ -588,7 +588,7 @@ function googleTranslateElementInit() {
 
 - Oh, except for, that was the night I got angry at him because he told me he had told his family my crypto app makes grands-a-night.
 - He had no reason to say such a thing, and I never said anything remotely like this.
-- He was, however, using the exact words of Winston May, Tottenham rape-gang leader, that I had mentioned in my [2015 police statement](../2011-to-2020/2015.md#statement-to-the-metropolitan-police) that the whole of Spain and North London seemed to be leering over while I wrote it.
+- He was, however, using the exact words of Winston May, Tottenham rape-gang leader, that I had mentioned in my [2015 police statement](../2011-to-2019/2015.md#statement-to-the-metropolitan-police) that the whole of Spain and North London seemed to be leering over while I wrote it.
 - She told him to say this, Lucy did, didn't she, and he had no idea it had come from a known pedophile rape-gang leader as part of an official witnesses Metropolitan police statement about North London rape-gangs.
 - Of course, Winston May said this about little white posh girls all the time, because that's how much money he had been promised for sedating, gang-raping, and filming us.
 

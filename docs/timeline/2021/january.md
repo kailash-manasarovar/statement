@@ -34,7 +34,7 @@ function googleTranslateElementInit() {
 - It's outrageous and I do not understand it.
 - I got on with everyone, it was a lovely job.
 - Again, something else is going on.
-- Chronicle Software is a company in the same high-frequency trading space that [Adaptive](../2011-to-2020/2018.md#hired-to-sedate-and-rape-in-the-office-then-manipulate-into-suicide-at-weareadaptive) and many crypto firms I worked with belong in.
+- Chronicle Software is a company in the same high-frequency trading space that [Adaptive](../2011-to-2019/2018.md#hired-to-sedate-and-rape-in-the-office-then-manipulate-into-suicide-at-weareadaptive) and many crypto firms I worked with belong in.
 - Java programming is a small world, getting smaller.
 - In 2025, I think they had heard about my growing infamy, on the grapevine, and were literally just curious about me.
 - They hired me for a bit, satisfied their curiosity, and got rid of me.
@@ -72,7 +72,7 @@ function googleTranslateElementInit() {
 ![The dream inside the rock at Massabielle](../../content/images/lourdes-dreaming.webp)
 
 - From that moment, I knew Archangel Michael as the boss.
-- I even told [Sandra Diaz, cat-porn star, (obviously not her real name)](../2011-to-2020/2014.md#sandra-rita-diaz) about this dream, and I now go to the rock to pay respect as much as possible whenever I am in Lourdes.
+- I even told [Sandra Diaz, cat-porn star, (obviously not her real name)](../2011-to-2019/2014.md#sandra-rita-diaz) about this dream, and I now go to the rock to pay respect as much as possible whenever I am in Lourdes.
 - I had thought that there were paintings of cherubs just like the one who whisked me off in one of the churches in Dénia, and in 2022 I went to look for them, but there weren't any.
 - I wonder if this feeling I had in the dream about the cherub was a comforting signpost to the existence of a person with strong faith in Dénia - even though no-one else believed him - who was going to help me.
 - When I did [the detox in Glastonbury in 2022](../2022/july.md#glastonbury), the female host was called Fiona, and I thought maybe the dream was something to do with her, but that really didn't make any sense.
