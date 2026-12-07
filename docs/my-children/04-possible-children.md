@@ -10,6 +10,12 @@
 - A lot of these children look so similar, like siblings.
 - Please help now, these kids don't have time while the people looking after them are more interested in the fact their mother is the most famous sedated rape-porn star in the world.
 
+## Me and Steve Terrell's?
+
+![Me and Steves](my-children/me-and-steve-terrell.jpg)
+
+- I bet there's a few.
+
 ## Eight abortions stopped
 
 - Were they scheduled and stopped because of my emails?

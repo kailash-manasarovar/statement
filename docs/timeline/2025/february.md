@@ -662,7 +662,7 @@ Anyway. With the best. Tell your team to come into the office pls.
 
 ## Michelle (I'm not being funny, but) Gordon
 
-- I already wrote about [meeting Michelle Gordon in 2010](2013 page: I deleted the chunk, check commits to make sure everything's in), just after I returned from India where I had been starring without my knowledge in [a month-long porn special with Jitendra Das](../2000-to-2010/2010.md#jitendra-das-yoga-teacher-porn-star).
+- I already wrote about meeting Michelle Gordon in 2010 (2013 page: I deleted the chunk, check commits to make sure everything's in), just after I returned from India where I had been starring without my knowledge in [a month-long porn special with Jitendra Das](../2000-to-2010/2010.md#jitendra-das-yoga-teacher-porn-star).
 - We had taken a Bikram hot-yoga class together in Old Street - possibly taught by [Taryn from Loka Yoga](../2026/july.md#loka-yoga) - and I believe it was her invitation; although I spoke with Richard Freed about the experience later too.
 - Michelle Gordon is an old school friend from Christ Church North Finchley and at the time she was working for Deutsche Bank or similar.
 - We had a coffee and a chat after the class in Angel Islington.
