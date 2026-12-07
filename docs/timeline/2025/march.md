@@ -236,7 +236,7 @@ function googleTranslateElementInit() {
 - When I saw him in January for training in Dublin, I asked him if he needed an assistant for Israel.
 - He said yes.
 - So, delighted, I immediately made my travel arrangements.
-- I hadn't visited Israel since 2012 when [I fell in love with the country and its people](../2011-to-2020/2012.md#tiferet).
+- I hadn't visited Israel since 2012 when [I fell in love with the country and its people](../2011-to-2020/2012.md#tiferet-square).
 - It's Purim too.
 - At the last minute, Steve has to cancel his course because of health issues.
 - I'm unable to cancel my travel plans and it's not clear when he's rescheduling, so I go on my own and have a blissful time wandering around Jerusalem and taking it all in; visiting The Wall every day and praying.
