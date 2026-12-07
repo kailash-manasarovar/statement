@@ -15,6 +15,7 @@
 ![Me and Steves](my-children/me-and-steve-terrell.jpg)
 
 - I bet there's a few.
+- Interesting location: https://www.facebook.com/brittany.russell.5243
 
 ## Eight abortions stopped
 
