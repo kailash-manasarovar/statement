@@ -91,7 +91,8 @@ nav:
       - "2019": timeline/2011-to-2019/2019.md
   - Day Of The Lord:
     - Day Of The Lord: timeline/day-of-the-lord.md
-    - "2020": timeline/2020/2020.md
+    - "2020": 
+      - "2020": timeline/2020/2020.md
     - "2021":
       - January: timeline/2021/january.md
       - March: timeline/2021/march.md 
