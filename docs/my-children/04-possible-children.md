@@ -2,8 +2,9 @@
 
 !!! danger
     - This section is like a scrapbook at the moment.
-    - As I receive info, I'm adding it, so it's a mess.
-    - I'll get round to sorting it shortly.
+    - As I receive info, and photos, I'm adding them, so it's a mess.
+    - This is new information for me and a little overwhelming.
+    - I'll get round to sorting it all out shortly.
     - Thank you for your patience.
 
 - A lot of these children look so similar, like siblings.
@@ -100,12 +101,16 @@
 - I suppose he was initially made for porn, then when it got around I was even more "special" than just the most famous rape-victim in the world... God knows. God help him.
 - I pray he's safe now.
 
-## Me and my mum lookalike
+## Me and my mum lookalikes
 
 - I heard she comes from eggs stolen in 2007 while I was living in Cami Llavador.
 - And there are two more from that period.
 
-![Me and mum](../my-children/my-children/me-and-mum.jpg)
+![Me and mum](my-children/me-and-mum.jpg)
+
+- This one has my mother's smile.
+
+![Mum's smile](my-children/my-mums-smile.jpg)
 
 ## Ruth
 
