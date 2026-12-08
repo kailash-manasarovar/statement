@@ -76,7 +76,7 @@ function googleTranslateElementInit() {
 
 ## Easter Saturday
 
-- I meet [Sandra Rita Diaz in Lourdes](../2011-to-2019/2014.md#march-to-july). 
+- I meet [Sandra Rita Diaz in Lourdes](../2011-to-2019/2014.md#lourdes). 
 - I tell her I'm in love.
 - I talk incessantly about the thoughts racing through and looping around my mind continuously. 
 - Sandra Rita Diaz can confirm how crazy I was about all this, and for how long too. It went on for well over 18 months more; I assume while I was being drugged.
