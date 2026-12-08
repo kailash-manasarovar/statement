@@ -186,6 +186,25 @@ function googleTranslateElementInit() {
 - These two sit with an elderly friend of mine who is vulnerable, and I don't like it - remember Benedetta was grooming the French pensioners in the choir in 2023/24 the last time I saw her/him. 
 - I bet she's a transvestite. It would be poetic.
 
+#### Alletru - from 2014 page
+
+- A woman called Alletru is another member of the same gang.
+- I believe she is Sandra's mother.
+- Sandra was sedating me at the sanctuary quite regularly, probably whenever we met from 2014-2024 when I realized what was going on and they all dropped away.
+- I have a sketchy memory of her introducing me to Alletru saying, giggly: *people say we're so similar, she could be my mother*, and me grunting - or whatever one is able to do when one is sedated and drugged as I was at that moment, my memory is an unvoiced grunt of acknowledgement.
+- In October 2026, with all the commotion and everything that's been going on, this woman turns up to do her stage week at the same time as me.
+- The porn-gangs of Lourdes and their spy supporters are all over me like scabies that week!
+- I recognize her, but I'm not sure how.
+- We're working in the same bath, bathing people together, and she has to speak - but she's keeping it to a minimum.
+- Her voice is *exactly* like Sandra's; sound, patterns, figures of speech, the laugh, everything.
+- The porn-gangs of Dénia may have given me brain damage regarding things that I see, but my hearing is on fire.
+- I realize who she it. And I tell her too.
+- She laughs and snickers as if nothing can stop them.
+- I ask about her children. She rattles off four names. I say, *not Benedetta*, and her eyes flash surprise.
+- This is when I decide to tell the women everything and write short explanations about my sedated rape-porn stardom in English, French, Italian, and Spanish and show everyone I meet.
+- Alletru! 
+- They've been making fools of us all!
+
 ### The woman smelling of heather
 
 - She kept walking past me at the SAME PLACE every morning.
