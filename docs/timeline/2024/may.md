@@ -208,7 +208,7 @@ function googleTranslateElementInit() {
 - It is "Vigas". 
 - I become convinced that this is the trumpet teacher's nickname because he has big legs.
 - At least, three of the set of trumpet teachers have big legs; not the [first man](../../crimes/protagonists/vidal-sastre.md#the-older-slimmer-shorter-greyer-man-the-angel), although they might be thickish they're not big and muscular like the [fourth muscle man](../../crimes/protagonists/vidal-sastre.md#5-dark-thick-curly-haired-deep-set-man), or like the other two (or three) who were tall men.
-- Certainly the [fourth man](../../crimes/protagonists/vidal-sastre.md#5-dark-thick-curly-haired-deep-set-man), the man that [interviewed me online with perfect English in 2016](../2011-to-2019/2016.md#march) was pumping iron.
+- Certainly the [fourth man](../../crimes/protagonists/vidal-sastre.md#5-dark-thick-curly-haired-deep-set-man), the man that [interviewed me online with perfect English in 2016](../2011-to-2019/2016.md#a-job-looking-at-genitals-all-day) was pumping iron.
 - Could this indeed be that guy's nickname? I bet it is.
 - There are sinister references from this account too, suggestions of violence.
 - Another post talks about just having had *coffee and pork crusts*.

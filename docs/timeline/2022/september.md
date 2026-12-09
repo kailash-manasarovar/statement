@@ -102,7 +102,7 @@ function googleTranslateElementInit() {
 !!! tip "Samuel's girlfriend"
     - Samuel's girlfriend is Venezuelan; an outsider.
     - She works at the English House.
-    - This is, interestingly enough, run by the same woman who *noticed* my [freshly mud-packed face in 2015](../2011-to-2019/2016.md#evidence-the-town-is-surveilling-me-without-my-knowledge) which seemed to me like she had seen me, except I had been in my flat in private.
+    - This is, interestingly enough, run by the same woman who *noticed* my [freshly mud-packed face in 2015](../2011-to-2019/2016.md#evidence-the-town-is-watching-my-every-move) which seemed to me like she had seen me, except I had been in my flat in private.
     - Samuel creates tension between myself and his girlfriend by telling her something that upsets her about me.
     - I notice this at the [choir concert in December](december.md#choir-concert) where she is very obviously not happy with me.
 
