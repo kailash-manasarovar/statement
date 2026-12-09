@@ -310,7 +310,7 @@ function googleTranslateElementInit() {
 - I meet Paul at Madrid airport.
 - He looks like an Ouderkerk ghoul, like someone who has chosen drugs over food for many years, like someone who does a lot of seriously hard drugs all the time.
 - He's borrowed clothes from the man he is apparently living with (it's a lie, he lives in his car) and it looks like the man leant him rags.
-- He reminds me of [how Busby, Winston May's rape-gang partner, looked outside the Rape Crisis centre in Hornsey in 2017](../2011-to-2019/2017.md#rape-crisis-hornsey).
+- He reminds me of [how Busby, Winston May's rape-gang partner, looked outside the Rape Crisis centre in Hornsey in 2017](../2011-to-2019/2017.md#identifying-busby-at-rape-crisis-hornsey).
 - I tell Paul he looks like a beggar man.
 - The day before I meet Paul at the airport, I collected the car which I had parked in car park B close to departures.
 - My car was at the airport garage in Madrid for two months.
