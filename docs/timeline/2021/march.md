@@ -57,7 +57,7 @@ function googleTranslateElementInit() {
 - The CEO is called Anthony Foy; a false name no doubt to trigger the Denia gangs who are aware of something big going on with Antonio Ruiz that I'm yet to know for sure about but it may be that he makes the porn babies for everyone.
 - They had a backend system which was supposed to run millions of crypto transactions safely and securely, but in truth it was eight [Raspberry Pis](https://www.raspberrypi.com/), that kept failing, networked together with string, knots, and bandages.
 - (Raspberry Pis are how schoolkids learn about computing.)
-- I'm scratching my chin now, just like [Harsha did in 2018](../2011-to-2019/2018.md#hired-to-sedate-and-rape-in-the-office-then-manipulate-into-suicide-at-weareadaptive) at Adaptive.
+- I'm scratching my chin now, just like [Harsha did in 2018](../2011-to-2019/2018.md#adaptive) at Adaptive.
 - I'm tasked with writing their Whitepaper.
 - I produce a detailed and honest description of everything they have, without ever once saying *it's never gonna work*, which it won't and doesn't.
 - They quietly hire another writer I never meet, who works with the CTO Brian Spector (*he's the man*, Anita told me, in a kind of breathless reverence), who had been out of the company for a short period while he was in rehab - I was told. 
@@ -85,7 +85,7 @@ function googleTranslateElementInit() {
 ### Anita tells me about her experience as a female-tech-colleague-you-hate
 
 - During one of our early chats before our relationship breaks down (monitored online and manipulated no doubt), Anita describes a time she was working for another crypto tech-firm in the City of London, pre-covid.
-- She details word-for-word the sort of thing I have experienced continually in my contract tech roles, and her story very much reminds me of [my time at Adaptive](../2011-to-2019/2018.md#hired-to-sedate-and-rape-in-the-office-then-manipulate-into-suicide-at-weareadaptive) and [working for Mike Wenham](../2000-to-2010/2010.md#mike-wenham).
+- She details word-for-word the sort of thing I have experienced continually in my contract tech roles, and her story very much reminds me of [my time at Adaptive](../2011-to-2019/2018.md#adaptive) and [working for Mike Wenham](../2000-to-2010/2010.md#mike-wenham).
 - I wondered if men had gone so totally mad that they only hire us for sport these days.
 - But we've had good experiences at work too, so it doesn't make any real sense to generalize like this.
 - Today, I wonder if Anita had also starred in a series of the *female-tech-colleague-you-despise* porn genre.
