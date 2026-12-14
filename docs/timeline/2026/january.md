@@ -79,6 +79,12 @@ function googleTranslateElementInit() {
 - One of them is standing at the next passport counter while I'm trying to explain what I'd written on my landing card - when I borrowed an employees Internet - which the website didn't save anyway.
 - She reminds me of [the very obvious CIA woman](../2024/january.md#the-obvious-cia-woman) that turned up to module 2 of Transforming Touch in Galway in 2024. I don't think they were *actually* the same woman but they looked exactly the same: same dress, same posture, same mannerism, same energy.
 
+### Jitendra Das's Ukrainian accomplice air-side
+
+- On the way back to BKK, I'm treated curiously roughly by security at Hyderabad, staged, interrogation, suspicious, etc.
+- Once air side and waiting for the flight, I see Jitendra Das's accomplice from Ukraine, the yoga teacher who brings (or used to, certainly was when I knew him) lots of young girls from Ukraine for his yoga courses.
+- Staged, again.
+
 ## A bridge collapses again
 
 - This is in reference to constant hints and suggestions that I would not be going back to the UK in January when I left Thailand; the thought of which was inordinately upsetting.
