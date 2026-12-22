@@ -126,18 +126,20 @@ function googleTranslateElementInit() {
 ## The botanical garden
 
 - I visit the garden.
-- Afterwards, I go for something to eat at the restaurant there.
+- It's a very hot day and I walked down.
+- Afterwards, I go for something to eat at the restaurant there and get a drink.
 - It becomes quickly apparent to me the staff have been instructed to ignore me, completely.
 - I'm sitting right in the middle of the restaurant, you cannot miss me.
 - New groups of people come and sit down and get served.
 - I'm still waiting. They haven't even brought me the menu.
-- The waiter brought me some water though, which I'm grateful for.
+- The waiter brought me some water though, with a lot of ice, which I'm extremely grateful for.
 - I wait and wait and wait.
 - And leave.
 - They hate me here.
 - There's Americans around too, at the next table.
 - While I'm waiting, the waiter drops some cutlery on the floor, picks it up, and puts it back into the main cutlery place, so I'm not so bothered.
-- Something weird going on here.
+- He doesn't like them either.
+- When you're the most hated person in the universe, this sort of thing is happening all the time so not worth mentioning until it is.
 
 ## Sedated-surgery egg extractions
 
