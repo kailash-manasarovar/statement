@@ -41,12 +41,12 @@
 - I understand they do this to have co-stars for incest porn starring me, their mother.
 - And I understand this is why they made so many babies; so they could murder them off and not worry about not having any more "product" for the murder porn.
 - I'm told they made porn actually in the conservatory starring me and her, and Antonio.
-- I also understand they did something very violent to Sarah and she may have been dismembered and made brain-dead for the most *special* carouses they film and probably invite the wealth to take part in down Las Marinas.
+- I also understand they did something very violent to Sarah and she may have been dismembered and made brain-dead for the most *special* carouses they film and probably invite the wealthy to take part in down Las Marinas.
 
 ### Brian and I have a son
 
 - I saw him in a photo.
-- A young man of around twenty who looks exactly like a child of Brian and mine.
+- A young man in his twenties who looks exactly like a child of Brian and me.
 - I wonder if Brian is aware; my guess he is, the poor man's whole life was utterly ruined.
 - Again, made for incest porn when the time's right I suppose - unless they already made it!
 - My view is the acting mothers of these porn babies are totally unaware.
@@ -88,6 +88,14 @@
 - Every one: the friendly local postman, my neighbor, the taxi driver, the sales man, all my male colleagues, my school friends, my father, my brother, my cousins, the famous men who know me, the delivery man, ..
 - Every one of them knew I had been made to murder my own tiny daughter in porn while I was sedated and so she would think it was me doing it.
 - And every one of those men delighted in it.
+
+### My mother, father, and brother abandoned me to this
+
+- My mother knew exactly what these people were capable of after they'd raped my brother, and yet she chose to abandon me to them.
+- My father knew EXACTLY what these people do, and has always loved it, and he threw me away to them for nothing.
+- I never knew these people; my brother, mother, and father.
+- I never knew you.
+- Stay away from me.
 
 ## The Beautiful Leap
 
