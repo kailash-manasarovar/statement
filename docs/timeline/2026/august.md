@@ -137,8 +137,6 @@ function googleTranslateElementInit() {
 - And leave.
 - They hate me here.
 - There's Americans around too, at the next table.
-- While I'm waiting, the waiter drops some cutlery on the floor, picks it up, and puts it back into the main cutlery place, so I'm not so bothered.
-- He doesn't like them either.
 - When you're the most hated person in the universe, this sort of thing is happening all the time so not worth mentioning until it is.
 
 ## Sedated-surgery egg extractions
