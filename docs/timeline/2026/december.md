@@ -37,26 +37,33 @@
 
 - Sarah was the Russian girl in my musical language class at the conservatory in 2014 with Mercedes.
 - My daughter, which means they were making children from stolen eggs back in 2000-2003, so likely that egg-extraction happened in Hastings with Brian.
+- I guess this explains why so many female heroin addicts were pregnant down there; I suppose too across the whole of the British smacked-up and devastated coastal areas.
 - I understand they do this to have co-stars for incest porn starring me, their mother.
-- And I understand they made porn in the conservatory with me and her, and Antonio starring.
-- I also understand they did something very violent to Sarah and she may have been dismembered and made brain dead for the most *special* carouses they film and probably invite to in Las Marinas.
+- And I understand this is why they made so many babies; so they could murder them off and not worry about not having any more "product" for the murder porn.
+- I'm told they made porn actually in the conservatory starring me and her, and Antonio.
+- I also understand they did something very violent to Sarah and she may have been dismembered and made brain-dead for the most *special* carouses they film and probably invite the wealth to take part in down Las Marinas.
 
 ### Brian and I have a son
 
 - I saw him in a photo.
 - A young man of around twenty who looks exactly like a child of Brian and mine.
-- I wonder if Brian is aware, if they did it to keep him quiet, or what.
+- I wonder if Brian is aware; my guess he is, the poor man's whole life was utterly ruined.
+- Again, made for incest porn when the time's right I suppose - unless they already made it!
+- My view is the acting mothers of these porn babies are totally unaware.
 
 ### The boy they chopped in half on CIA request
 
-- I see a tiny boy without arms or legs who also has no lower torse.
+- I see a tiny boy without arms or legs who also has no lower torso.
+- It looks like they chopped him in half and removed his arms at the same time.
+- He's beautiful though.
 - He is with an American (spy no doubt) somewhere in Asia.
-- The floor of the guesthouse has been washed with soapy water.
+- The floor outside the guesthouse rooms has been washed with soapy water.
 - The American is kicking the boy across the soapy floor and he is sliding through the water and squealing with delight.
 - The boy is mine and Antonio's son.
-- I understand he could very well be Jesus, and that his birthday was 25th December, and he was born of a virgin.
+- I understand he could very well be Jesus, and that his birthday was 25th December so they even called him Jesus in Las Marinas, and that he was born of a virgin.
+- I believe the Americans renamed him to their own taste.
 
-### Hundreds more
+### Hundreds maybe thousands more
 
 - I guess.
 - I want the world to know about every last one.
