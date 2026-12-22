@@ -29,7 +29,7 @@
 #### The cars they bought
 
 - A lot of pics came in then of extremely valuable cars against this recording.
-- I understand the payments zkSync made for these services were huge - all from tech funding by the way, they have no product.
+- I understand the payments zkSync made to the Las Marinas pornographers for these services were huge - all from tech funding by the way, they have no product.
 
 ### Sarah my daughter
 
@@ -73,6 +73,12 @@
 - And the hat I have with Antonio's name on it exploded at the same time.
 
 ![Antonio's head blew off](../../content/images/antonios-hat-exploded.jpeg)
+
+## Every man who snickered at me knew about my daughter's porn murder
+
+- Every one: the friendly local postman, my neighbor, the taxi driver, the sales man, all my male colleagues, my school friends, my father, my brother, my cousins, the famous men who know me, the delivery man, ..
+- Every one of them knew I had been made to murder my own tiny daughter in porn while I was sedated and so she would think it was me doing it.
+- And every one of those men delighted in it.
 
 ## The Beautiful Leap
 
