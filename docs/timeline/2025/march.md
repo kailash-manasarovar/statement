@@ -296,6 +296,7 @@ function googleTranslateElementInit() {
 ### The beautiful blond toddler
 
 - I see her everywhere with her blond father who may be Russian.
+- The way none of the people on my floor could look at me, or acknowledge me, when we were in the safe room at 2am or whenever it was. As if I wasn't even there.
 
 ### Bach's Christmas Oratorio
 
