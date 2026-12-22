@@ -2,6 +2,8 @@
 
 ## The trenches
 
+- [The trenches](../../content/documents/trenches/facebook-61593920861873-21_12_2026-0lUDvthk.zip)
+
 ### Sofia my daughter
 
 - Murdered on request by my employers at the time, zkSync, in porn with me unconscious in my bedroom (I suppose my bedroom with all the cameras).
