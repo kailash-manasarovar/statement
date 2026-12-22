@@ -293,6 +293,10 @@ function googleTranslateElementInit() {
 - Did Esther get one?
 - Mousses play games online when I get home by stating *the Theatron*, on fake accounts, suggesting that whatever happened there only I knew about, and I believed it for a long time.
 
+### The beautiful blond toddler
+
+- I see her everywhere with her blond father who may be Russian.
+
 ### Bach's Christmas Oratorio
 
 - The Jerusalem Baroque Orchestra played at the YMCA in Jerusalem the week I was there.
