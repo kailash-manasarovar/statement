@@ -20,4 +20,4 @@ function googleTranslateElementInit() {
 - Something told me to leave, and quickly, so I did.
 - He was so upset about it on the phone later, irrationally so, I had to tell him to calm down, he kept phoning back again and again whining about it.
 - I guess there could have been an "event" and I felt bad enough to walk out.
-- Curiously there are a lot of "witches" in Hastings because one of the most famous black magic proponents lived there... what was his name now. I don't care. He was very famous for witchcraft and ended up dying in poverty in Hastings with asthma in the early 20th century. I often wondered if his vibes had destroyed the place.
+- Curiously there are a lot of "witches" in Hastings because one of the most famous black magic proponents lived there... what was his name now. I don't care. He was very famous for witchcraft, and sex magic interestingly, and ended up dying in poverty in Hastings with asthma in the early 20th century. His motto was "do what you will is the whole of the law", which is not very bright. I often wondered if his perverted vibes had destroyed the place.
