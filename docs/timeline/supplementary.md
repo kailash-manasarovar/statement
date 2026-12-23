@@ -8,6 +8,17 @@ function googleTranslateElementInit() {
 }
 </script>
 
+## Queen's Avenue Muswell Hill 2003 probably
+
+- I'm with Matthew Copeland.
+- We go to visit his friends who live on a bottom floor flat in Queen's Avenue on the same side as the rape house.
+- The man is called Craig, I think, and he's a DJ.
+- Something happens and I'm, apparently, making an epic fool of myself and upsetting everyone and Matthew says we're leaving.
+- I have that lack of boundaries, intimate feeling with this Craig.
+- There are two other women in the apartment I don't know.
+- It's a middle class environment.
+- When we're leaving, Matthew is seemingly furious with me: *you're so embarrassing Kate*, he tells me as we cross Queen's Avenue.
+
 ## Hastings 2002
 
 - Looking for a job, I answered an online ad from a man who lived within walking distance to St Andrew's Square in a cul-de-sac with big oldish houses.
@@ -22,3 +33,4 @@ function googleTranslateElementInit() {
 - He was so upset about it on the phone later, irrationally so, I had to tell him to calm down, he kept phoning back again and again whining.
 - Was he worried?
 - I guess there could have been an "event" that day and I felt bad enough to walk out.
+
